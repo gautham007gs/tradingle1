@@ -103,7 +103,7 @@ function AdLeaderboard() {
     <div className="trd-container my-2">
       <div className="flex flex-col items-center justify-center border-y border-dashed border-[#ccc] bg-[#fafafa] py-4">
         <span className="text-[9px] font-[600] uppercase tracking-[0.1em] text-[#aaa] mb-2">Advertisement</span>
-        <div className="w-full max-w-[728px] min-h-[70px] h-auto bg-gradient-to-r from-[#1a1a2e] to-[#e51503] flex items-center justify-between px-4 sm:px-8 rounded mx-2 sm:mx-4 py-3">
+        <div className="w-full max-w-[728px] min-h-[70px] h-auto bg-[#111] flex items-center justify-between px-4 sm:px-8 mx-2 sm:mx-4 py-3">
           <div className="text-white min-w-0 flex-1 pr-3">
             <div className="text-[10px] font-[600] uppercase text-[#ffcccc] mb-1">Sponsored</div>
             <div className="text-[15px] sm:text-[20px] font-[600] leading-tight">Open a Free Demat Account</div>
@@ -201,7 +201,7 @@ export default function HomePageContent({
 
   return (
     <main id="main-content" className="flex-1" tabIndex={-1}>
-      {/* ══ DATE STRIP ══════════════════════════════════════════ */}
+      {/* ══ DATE STRIP ══════════════════════════���═══════════════ */}
       <div className="trd-container flex items-center justify-between py-[7px] border-b border-[#e6e6e6] text-[11px] text-[#767676]">
         <span className="font-[500] truncate mr-2" suppressHydrationWarning>{dateStr}</span>
         <span className="hidden sm:inline uppercase tracking-[0.08em] flex-shrink-0">India Edition</span>

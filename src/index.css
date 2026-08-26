@@ -27,17 +27,17 @@
     --it-brand-hover: #f05143;
     --it-cat-brand: #e51503;
     --it-tech-brand: #ff006a;
-    --it-border: #e2e2e2;
-    --it-widget-border: #e2e2e2;
-    --it-card-border: #e2e2e2;
-    --it-muted-bg: #f3f4ef;
-    --it-ad-bg: #f3f4ef;
+    --it-border: #d9d9d9;
+    --it-widget-border: #d9d9d9;
+    --it-card-border: #d9d9d9;
+    --it-muted-bg: #f5f5f5;
+    --it-ad-bg: #f5f5f5;
     --it-link: #000000;
-    --it-widget-gap: 15px;
-    --it-story-para-gap: 20px;
-    --it-margin-15: 15px;
+    --it-widget-gap: 16px;
+    --it-story-para-gap: 24px;
+    --it-margin-15: 16px;
     --it-layout-max: 100%;
-    --it-radius: 4px;
+    --it-radius: 0px;
 
     --ff-three: var(--it-fontfamily);
     --ff-ui: var(--it-fontfamily);
@@ -4265,7 +4265,7 @@ html:not(.dark) .article-more-row {
   padding-bottom: 14px !important;
 }
 
-/* ════════════════════════════════════════════���══════════════
+/* ════════════════════════════════════��═══════���══════════════
    DUAL CATEGORY PANEL — Magazine-style editorial layout
    ═══════════════════════════════════════════════════════════ */
 
@@ -6052,7 +6052,7 @@ html:not(.dark) .more-tradingle-package + .more-tradingle-package,
   min-width: 0;
 }
 
-/* ── Rail wrappers ─────────────────────────────────────────────────────── */
+/* ── Rail wrappers ───────────────────��─────────────────────────────────── */
 .article-left-rail,
 .article-right-rail {
   min-width: 0;

@@ -321,7 +321,73 @@
   cursor: wait;
 }
 
-/* ═══════════════════════════════════════════════════════════════
+/* Bloomberg-inspired editorial system: compact chrome, hairline rules, no cards or gradients. */
+:root {
+  --editorial-ink: #000000;
+  --editorial-paper: #ffffff;
+  --editorial-rule: #d9d9d9;
+  --editorial-muted: #666666;
+  --editorial-red: #e51503;
+}
+
+html:not(.dark) body {
+  background: var(--editorial-paper);
+  color: var(--editorial-ink);
+}
+
+.trd-container {
+  width: min(100% - 32px, 1270px);
+  margin-inline: auto;
+}
+
+.top-nav,
+.top-nav-bar,
+.site-footer {
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+.top-nav-bar {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14) !important;
+}
+
+.top-nav-inner {
+  min-height: 56px;
+}
+
+.top-nav-link,
+.top-nav-util-btn {
+  border-radius: 0 !important;
+  font-size: 11px !important;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.home-before-picks-card-image,
+.home-below-sidebar,
+.trd-card-hover,
+.trd-ad-slot--empty {
+  border-radius: 0 !important;
+}
+
+.home-section-heading-bar {
+  border-bottom: 1px solid var(--editorial-ink);
+  padding-bottom: 9px;
+  margin-bottom: 20px;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+@media (max-width: 640px) {
+  .trd-container {
+    width: min(100% - 24px, 1270px);
+  }
+}
+
+/* ═══════════════════════════════════════════��═══════════════════
    NDTV-style Homepage — Below-Hero 2-column grid
    ═══════════════════════════════════════════════════════════════ */
 
@@ -1714,7 +1780,7 @@
   margin-top: 3px;
 }
 
-/* ═══════════════════════════════════════════════════════════════
+/* ══════════════════════════���════════════════════════════════════
    TAG PAGE
    ═══════════════════════════════════════════════════════════════ */
 .tag-header-band {
@@ -2268,7 +2334,7 @@
 .it-row-link:hover .it-row-image,
 .it-row:hover .it-row-image { transform: scale(1.05); }
 
-/* ── Mid-list divider ad ─────────────────────────────────────── */
+/* ── Mid-list divider ad ─────��───────────────────────────────── */
 .it-divider-ad {
   padding: 12px 0;
   border-bottom: 1px solid hsl(var(--border));
