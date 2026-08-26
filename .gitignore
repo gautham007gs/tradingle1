@@ -1,0 +1,32 @@
+# v0 sandbox internal files
+__v0_runtime_loader.js
+__v0_devtools.tsx
+__v0_jsx-dev-runtime.ts
+.snowflake/
+.v0-trash/
+.vercel/
+
+# Environment variables — never commit real secrets
+.env
+.env.*
+!.env.example
+
+# Database dumps — contain production user data and password hashes; never commit
+*.sql
+*/*.sql
+# Issue #13: allow migration scripts to be committed — they contain only DDL,
+# no user data. Dumps created from mysqldump/phpMyAdmin etc. should never be here.
+!database/migrations/*.sql
+!database/migrations/**/*.sql
+!api/migrations/*.sql
+Hostinger*
+
+# Common ignores
+node_modules
+.next/
+.DS_Store
+# Build artifacts
+*.tsbuildinfo
+
+# Logs
+*.log
