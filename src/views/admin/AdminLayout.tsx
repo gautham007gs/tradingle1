@@ -167,7 +167,7 @@ const AdminLayout = () => {
   );
 
   return (
-    <div className="flex min-h-screen flex-col bg-gradient-to-br from-muted/40 via-background to-muted/30 md:flex-row">
+    <div className="flex min-h-screen flex-col bg-background md:flex-row">
       {/* Mobile header */}
       <div className="md:hidden flex items-center justify-between border-b bg-card/95 p-4">
         <div className="flex items-center gap-2">

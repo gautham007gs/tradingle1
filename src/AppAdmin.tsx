@@ -51,7 +51,7 @@ const queryClient = new QueryClient({
 });
 
 const PageLoader = () => (
-  <div className="min-h-screen bg-gradient-to-br from-muted/40 via-background to-muted/30 flex items-center justify-center" aria-hidden="true">
+  <div className="min-h-screen bg-background flex items-center justify-center" aria-hidden="true">
     <div className="flex flex-col items-center gap-3">
       <div className="h-8 w-8 rounded-full border-2 border-primary border-t-transparent animate-spin" />
       <span className="text-xs text-muted-foreground">Loading CMS…</span>
